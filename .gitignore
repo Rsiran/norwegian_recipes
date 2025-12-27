@@ -1,0 +1,65 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual Environments ---
+venv/
+env/
+ENV/
+.env
+
+# --- Scrapy ---
+.scrapy/
+*.log
+*.json
+*.jsonl
+*.csv
+*.xml
+
+# --- Project Specific ---
+# Ignore the selenium harvester output
+tine_urls.json
+
+# --- IDE Settings ---
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# --- OS Generated Files ---
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Trashes
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Sensitive Data ---
+# If you eventually move credentials out of settings.py
+secrets.py
+local_settings.py
